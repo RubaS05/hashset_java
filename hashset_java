@@ -1,0 +1,29 @@
+import java.util.*;
+import java.lang.*;
+import java.io.*;
+import java.util.Scanner;
+import java.util.HashSet;
+class Codechef
+{
+	public static void main (String[] args) throws java.lang.Exception
+	{
+		// your code goes here
+Scanner obj=new Scanner(System.in);
+int t=obj.nextInt();
+for(int m=0;m<t;m++){
+    
+    int n=obj.nextInt();
+    int arr[]=new int[n];
+    HashSet<Integer> hash=new HashSet<>();
+    for(int i=0;i<n;i++){
+        arr[i]=obj.nextInt();
+    }
+    
+    for(int i:arr){
+        hash.add(i);
+    }
+    int sizes=hash.size();
+    System.out.println(sizes);
+}
+	}
+}
